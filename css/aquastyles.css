@@ -65,7 +65,35 @@ h2{
 	text-align: center;
 }
 
+.display{
+	text-align: center;
+	font-family: "Epilogue", sans-serif;
+	font-weight: 400;
+	line-height: 1.5em;
+	font-size: 1em;
+	color:#003150;
+	width: 80%;
+	margin: 1em auto 0;	
+}
 
+.hide-box{
+	display: none !important;
+}
+
+.show-box{
+	display: block !important;
+}
+
+
+.verse-box{
+	background-color: #FFFAE8;
+	padding: 1.2em 1em;
+	border-radius: 4px;
+}
+
+.generate, .openclam{
+	width: 50%;
+}
 
 /* FOOTER STYLES */
 
