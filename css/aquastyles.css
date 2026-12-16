@@ -1,0 +1,199 @@
+/* GENERAL STYLES */
+
+body{
+	background-image: url("../img/blue_background.jpg");
+	margin: 0 auto;
+	width: 100%;
+	position: relative;
+	background-size: cover;
+	background
+}
+
+.swim-link:link{
+	color:#003150;
+	text-decoration: none;
+}
+
+.swim-link:visited{
+	color:#003150;
+	text-decoration: none;
+}
+
+.swim-link:hover{
+	color:#015845;
+	font-weight: 600;
+}
+
+.swim-link:active{
+	color:#ffffff;
+	font-weight: 600;
+}
+
+.value-fig{
+	width: 60%;
+	margin: 0 auto;
+}
+
+.value-fig:hover{
+	background: rgba(255,255,255,0.5);
+	border-radius: 4px;
+}
+
+.master-div{
+	width: 95%;
+	margin:6em auto;
+}
+
+
+p{
+	font-family: "Epilogue", sans-serif;
+	font-weight: 400;
+	line-height: 1.8em;
+	font-size: 0.9em;
+	color:#003150;
+}
+
+
+h2{
+	font-family: "Space Mono", sans-serif;
+	color: #003150;
+	font-size: 1.8em;
+	font-weight: 400;
+}
+
+.featured{
+	text-align: center;
+}
+
+
+
+/* FOOTER STYLES */
+
+footer{
+	background-color: #003150;
+	padding: 3em;
+	position: relative;
+	bottom: -1em;
+	
+}
+
+footer p{
+	color: #FFF7F6;
+	font-size: 0.7em;
+	font-family: "Epilogue", sans-serif;
+	text-align: center;
+}
+
+/* END OF FOOTER STYLES */
+	
+/* END OF GENERAL STYLES */
+
+
+/* HOME STYLES */
+
+.home-header h2{
+	width: 70%;
+	margin: 0 auto;
+	padding-top: 0.8em;
+}
+
+
+.value-fig img{
+	margin: 1em auto;
+	padding-top: 1.2em;
+	width: 40%;
+}
+
+
+
+figcaption{
+	font-family: "Epilogue", sans-serif;
+	font-weight: 400;
+	font-size: 1.2em;
+	color: #383838;
+	text-align: center;
+	line-height: 1.5em;
+	padding-bottom: 1.2em;
+}
+
+figure img{
+	width: 70%;
+	margin: 0 auto 1em auto;
+	display: block;
+}
+
+
+
+
+/* END HOME STYLES */
+
+
+
+@media	only	screen	and	(min-width:	45em)	{ 
+
+
+figure{
+	width: 35%;
+	display: inline-block;
+	vertical-align: top;
+	margin-left: 7%;
+	margin-right: 7%;
+}
+
+
+
+}
+
+
+@media	only	screen	and	(min-width:	55em)	{  /* MEDIA QUERY  !!!!!! */
+
+/* GENERAL STYLES */
+	
+.main-logo{
+		width: 65%;
+		margin-top: 2em;
+}
+
+body{
+	padding-bottom: 3em;
+	margin-top: 5em;
+}
+
+.page-title{
+	padding-top: 1em;
+}
+
+footer{
+
+	bottom: -3em;
+
+}
+
+.home footer{
+	position: relative;
+}
+
+
+.home-header{
+	margin-top: -1em;
+	margin-bottom: 3em;
+	padding: 6.5em 0;
+}
+
+
+
+  /* LINKS */
+
+.value-fig img{
+	width: 55%;
+}
+
+
+	
+.master-div{
+		width: 70%;
+		margin: 0 auto;
+}
+	
+}
+
