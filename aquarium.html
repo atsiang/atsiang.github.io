@@ -15,6 +15,7 @@
 	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 <link rel="icon" href="favicon.ico" type="image/x-icon">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
 </head>
 
@@ -46,20 +47,59 @@
 		</figure>	
 		
 		
-<iframe data-testid="embed-iframe" style="border-radius:12px; margin-top: 2em; padding: 0 6%;" src="https://open.spotify.com/embed/playlist/6h1eBbzuaeFPBtyepkDGyu?utm_source=generator&si=f9b42409e48d4e36" width="88%" height="452" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe data-testid="embed-iframe" style="border-radius:12px; margin-top: 2em; margin-bottom:2em; padding: 0 6%;" src="https://open.spotify.com/embed/playlist/6h1eBbzuaeFPBtyepkDGyu?utm_source=generator&si=f9b42409e48d4e36" width="88%" height="452" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
 
+
+<input type="image" class='openclam' src="img/openclam.svg" style="margin: 0 auto; display: none;" />
+<input type="image" class='generate' src="img/closedclam.svg" style="margin: 0 auto; display: block;" />
+<h1 class='display'></h1>
+<p style="text-align: center;" class="instruction">open the clam for a surprise :)</p>
 
 </div>
-
-
-
-
 <footer>
 
 	
 	<p>© mj tsiang 2026 • hand coded with love by yours truly </p>
+<script>
+(function($){
+    
+	$.PickRandom = function(el, options){
 	
+		this.$el = $(el);
+        this.$location = $(options.location)
+        this.phrases = options.phrases
+
+		this.$el.click(this.pick.bind(this));
+	};
+    
+    $.PickRandom.prototype.pick = function(){
+        random = Math.floor(Math.random() * this.phrases.length);
+        this.$location.html(this.phrases[random]);
+    };
+    
+	$.fn.pickRandom = function(options){
+		return this.each(function(){
+			new $.PickRandom(this, options);
+		});
+	}
+
+})(jQuery);
+
+$(".generate").pickRandom({ 
+    location: '.display',
+    phrases: ['“May the God of hope fill you with all joy and peace as you trust in him, so that you may overflow with hope by the power of the Holy Spirit.”<br> - Romans 15:13', '“Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge Him, and He will make your paths straight.”<br>- Proverbs 3:5-6', '"So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand." <br>- Isaiah 41:10', '"Dear children, let us not love with words or speech but with actions and in truth. " <br> - 1 John 3:18', '"I praise you because I am fearfully and wonderfully made; your works are wonderful, I know that full well."<br>- Psalm 139:14', '"Be joyful in hope, patient in affliction, faithful in prayer."<br>- Romans 12:12']
+});
+
+$("input").click(function(){
+    $(".display").addClass("verse-box");
+    $(".generate").addClass("hide-box");
+    $(".openclam").addClass("show-box");
+    $(".instruction").addClass("hide-box");
+    
+  });
+
+</script>	
 </footer>		
 </body>
 
